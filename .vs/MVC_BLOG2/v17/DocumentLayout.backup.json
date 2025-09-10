@@ -1,0 +1,668 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\data\\roleinitilazer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\data\\roleinitilazer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\data\\contentinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\data\\contentinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\models\\membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\models\\membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\repositories\\publicationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\repositories\\publicationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\repositories\\membershiprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\repositories\\membershiprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\views\\content\\editcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\views\\content\\editcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\views\\content\\createcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\views\\content\\createcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\views\\content\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\views\\content\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\controllers\\contentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\controllers\\contentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\viewmodels\\contentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\viewmodels\\contentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\viewmodels\\categoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\viewmodels\\categoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\interfaces\\ipublication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\interfaces\\ipublication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\interfaces\\icategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\interfaces\\icategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\models\\publication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\models\\publication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\views\\account\\settings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\views\\account\\settings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\viewmodels\\changepasswrdviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\viewmodels\\changepasswrdviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\views\\membership\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\views\\membership\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\controllers\\membershipcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\controllers\\membershipcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\interfaces\\imembership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\interfaces\\imembership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\views\\admin\\editroles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\views\\admin\\editroles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\viewmodels\\changeroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\viewmodels\\changeroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\viewmodels\\edituserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\viewmodels\\edituserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\viewmodels\\registeruserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\viewmodels\\registeruserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|c:\\users\\nevermind\\source\\repos\\mvc_blog2\\mvc_blog2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623E5C8B-3F4F-4A60-A7ED-7AB892341B7C}|MVC_BLOG2\\MVC_BLOG2.csproj|solutionrelative:mvc_blog2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 29,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Content\\EditCategory.cshtml",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Views\\Content\\EditCategory.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Content\\EditCategory.cshtml",
+              "RelativeToolTip": "MVC_BLOG2\\Views\\Content\\EditCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T17:43:02.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Content\\CreateCategory.cshtml",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Views\\Content\\CreateCategory.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Content\\CreateCategory.cshtml",
+              "RelativeToolTip": "MVC_BLOG2\\Views\\Content\\CreateCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T17:42:09.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Content\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Views\\Content\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Content\\Index.cshtml",
+              "RelativeToolTip": "MVC_BLOG2\\Views\\Content\\Index.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAcwGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T17:41:25.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ContentController.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Controllers\\ContentController.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Controllers\\ContentController.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Controllers\\ContentController.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Controllers\\ContentController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA3wGYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T17:38:06.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ContentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\ViewModels\\ContentViewModel.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\ViewModels\\ContentViewModel.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\ViewModels\\ContentViewModel.cs",
+              "RelativeToolTip": "MVC_BLOG2\\ViewModels\\ContentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T17:37:00.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoryViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\ViewModels\\CategoryViewModel.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\ViewModels\\CategoryViewModel.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\ViewModels\\CategoryViewModel.cs",
+              "RelativeToolTip": "MVC_BLOG2\\ViewModels\\CategoryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T17:36:24.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContentInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Data\\ContentInitializer.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Data\\ContentInitializer.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Data\\ContentInitializer.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Data\\ContentInitializer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwDIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T17:32:59.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PublicationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Repositories\\PublicationRepository.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Repositories\\PublicationRepository.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Repositories\\PublicationRepository.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Repositories\\PublicationRepository.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAwCYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T17:30:26.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IPublication.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Interfaces\\IPublication.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Interfaces\\IPublication.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Interfaces\\IPublication.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Interfaces\\IPublication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T17:29:42.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Repositories\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T17:28:30.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ICategory.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Interfaces\\ICategory.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Interfaces\\ICategory.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Interfaces\\ICategory.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Interfaces\\ICategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T17:28:11.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Publication.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Models\\Publication.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Models\\Publication.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Models\\Publication.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Models\\Publication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T17:25:23.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Models\\Category.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T17:24:56.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Settings.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Account\\Settings.cshtml",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Views\\Account\\Settings.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Account\\Settings.cshtml",
+              "RelativeToolTip": "MVC_BLOG2\\Views\\Account\\Settings.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T17:22:40.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ChangePassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Views\\Account\\ChangePassword.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeToolTip": "MVC_BLOG2\\Views\\Account\\ChangePassword.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T17:20:53.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ChangePasswrdViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\ViewModels\\ChangePasswrdViewModel.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\ViewModels\\ChangePasswrdViewModel.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\ViewModels\\ChangePasswrdViewModel.cs",
+              "RelativeToolTip": "MVC_BLOG2\\ViewModels\\ChangePasswrdViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T17:18:15.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "MVC_BLOG2\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T17:17:17.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Membership\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Views\\Membership\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Membership\\Index.cshtml",
+              "RelativeToolTip": "MVC_BLOG2\\Views\\Membership\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T17:08:54.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MembershipController.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Controllers\\MembershipController.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Controllers\\MembershipController.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Controllers\\MembershipController.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Controllers\\MembershipController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T17:07:54.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MembershipRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Repositories\\MembershipRepository.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Repositories\\MembershipRepository.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Repositories\\MembershipRepository.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Repositories\\MembershipRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:45:07.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IMembership.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Interfaces\\IMembership.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Interfaces\\IMembership.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Interfaces\\IMembership.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Interfaces\\IMembership.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:44:15.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Membership.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Models\\Membership.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Models\\Membership.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Models\\Membership.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Models\\Membership.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:43:36.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EditRoles.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Admin\\EditRoles.cshtml",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Views\\Admin\\EditRoles.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Admin\\EditRoles.cshtml",
+              "RelativeToolTip": "MVC_BLOG2\\Views\\Admin\\EditRoles.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T16:38:10.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Admin\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Views\\Admin\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Admin\\Edit.cshtml",
+              "RelativeToolTip": "MVC_BLOG2\\Views\\Admin\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T16:36:54.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "MVC_BLOG2\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T16:35:22.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAcwIQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:18:06.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ChangeRoleViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\ViewModels\\ChangeRoleViewModel.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\ViewModels\\ChangeRoleViewModel.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\ViewModels\\ChangeRoleViewModel.cs",
+              "RelativeToolTip": "MVC_BLOG2\\ViewModels\\ChangeRoleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:17:01.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "EditUserViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\ViewModels\\EditUserViewModel.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\ViewModels\\EditUserViewModel.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\ViewModels\\EditUserViewModel.cs",
+              "RelativeToolTip": "MVC_BLOG2\\ViewModels\\EditUserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:15:13.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "RegisterUserViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\ViewModels\\RegisterUserViewModel.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\ViewModels\\RegisterUserViewModel.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\ViewModels\\RegisterUserViewModel.cs",
+              "RelativeToolTip": "MVC_BLOG2\\ViewModels\\RegisterUserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:13:59.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RoleInitilazer.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Data\\RoleInitilazer.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Data\\RoleInitilazer.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Data\\RoleInitilazer.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Data\\RoleInitilazer.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wBwAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:07:32.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MVC_BLOG2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAADwvzsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T16:05:20.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "MVC_BLOG2\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T16:01:56.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAAwLUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:57:15.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "MVC_BLOG2\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:56:20.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "MVC_BLOG2\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T15:54:19.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\appsettings.json",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\appsettings.json",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\appsettings.json",
+              "RelativeToolTip": "MVC_BLOG2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-08T15:50:56.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Data\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Data\\ApplicationContext.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Data\\ApplicationContext.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Data\\ApplicationContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:49:08.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Models\\User.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:46:11.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:45:45.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Program.cs",
+              "RelativeDocumentMoniker": "MVC_BLOG2\\Program.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\MVC_BLOG2\\MVC_BLOG2\\Program.cs",
+              "RelativeToolTip": "MVC_BLOG2\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAgwC0AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:45:27.239Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
